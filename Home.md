@@ -1,0 +1,1 @@
+Mi sistema representa un control de llenado de un tanque de agua entre dos puntos establecidos por hardware. Se mantiene el volumen de agua configurada utilizando el encendido y apagado de una bomba de agua. El nivel de agua es medido por dos sensores, uno de nivel máximo y uno de nivel mínimo, dichos sensores de nivel son emulados.
